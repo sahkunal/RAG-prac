@@ -1,0 +1,48 @@
+
+# RAG Framework
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# AI Models - OpenAI and Mistral
+langchain-openai
+langchain-mistralai
+openai
+mistralai
+
+# Vector Database
+chromadb
+langchain-chroma
+
+# Embeddings and Tokenization
+tiktoken
+
+# Document Processing
+pypdf
+python-docx
+pandas
+openpyxl
+beautifulsoup4
+unstructured
+
+# Backend and API
+fastapi
+uvicorn[standard]
+python-multipart
+requests
+httpx
+
+# Environment and Configuration
+python-dotenv
+pydantic
+
+# Frontend
+streamlit
+
+# Retrieval and RAG Evaluation
+rank-bm25
+ragas
+
+# Monitoring and Tracing
+langsmith
